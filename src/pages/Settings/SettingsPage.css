@@ -1,0 +1,80 @@
+.settings-page {
+  max-width: 950px;
+}
+
+.settings-section {
+  margin-bottom: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.settings-section h2 {
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.72rem;
+}
+
+.setting-row {
+  min-height: 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.setting-row > div:first-child {
+  display: grid;
+}
+
+.setting-row small {
+  color: var(--muted);
+}
+
+.setting-row select {
+  width: 180px;
+}
+
+.color-picker {
+  display: flex;
+  gap: 9px;
+}
+
+.color-picker button {
+  width: 22px;
+  height: 22px;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.color-picker button.selected {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
+.toggle {
+  width: 43px;
+  padding: 3px;
+  border: 0;
+  border-radius: 99px;
+  background: var(--surface-3);
+  cursor: pointer;
+}
+
+.toggle span {
+  display: block;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: white;
+  transition: 0.2s;
+}
+
+.toggle.on {
+  background: var(--primary);
+}
+
+.toggle.on span {
+  translate: 20px;
+}

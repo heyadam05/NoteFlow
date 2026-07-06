@@ -1,0 +1,66 @@
+.editor-heading,
+.editor-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.editor-heading a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 28px 0 20px;
+}
+
+.tags-label {
+  margin-bottom: 20px;
+}
+
+.tag-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.tag-picker button {
+  padding: 3px 8px;
+  border-radius: 99px;
+  background: var(--surface-3);
+  color: var(--muted);
+  font-size: 0.72rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.tag-picker button.selected {
+  color: white;
+  border-color: var(--primary);
+  background: color-mix(in srgb, var(--primary), transparent 70%);
+}
+
+.editor-footer {
+  margin-top: 13px;
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .editor-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

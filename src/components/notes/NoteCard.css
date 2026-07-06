@@ -1,0 +1,67 @@
+.note-card {
+  position: relative;
+  min-height: 205px;
+  background: linear-gradient(140deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
+  border-radius: 9px;
+  overflow: hidden;
+  transition: 0.2s ease;
+}
+
+.note-card:hover {
+  translate: 0 -3px;
+  box-shadow: var(--shadow);
+  border-color: color-mix(in srgb, var(--primary), var(--border) 55%);
+}
+
+.note-card > a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 18px;
+}
+
+.note-card h3 {
+  padding-right: 28px;
+  margin-bottom: 8px;
+}
+
+.note-card p {
+  color: var(--muted);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.note-card footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 15px;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.note-card footer b {
+  margin-left: auto;
+  font-weight: 500;
+}
+
+.pin {
+  position: absolute;
+  z-index: 2;
+  right: 11px;
+  top: 11px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.pin.active {
+  color: var(--primary);
+  fill: currentColor;
+}

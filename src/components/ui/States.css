@@ -1,0 +1,17 @@
+.state {
+  min-height: 45vh;
+  display: grid;
+  place-content: center;
+  place-items: center;
+  text-align: center;
+  color: var(--muted);
+}
+
+.state strong {
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.state button {
+  padding: 8px 14px;
+}
